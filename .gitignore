@@ -1,0 +1,13 @@
+# Secrets
+.env
+backend/.env
+frontend/.env
+
+# Build outputs & dependencies
+node_modules/
+frontend/dist/
+backend/bin/
+backend/obj/
+*.db
+*.user
+.vs/
